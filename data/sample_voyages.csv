@@ -1,0 +1,11 @@
+Voyage_ID,Ship_Type,Distance_km,Speed_knots,Fuel_Consumed_tons
+V001,Cargo,1500,15,750.00
+V002,Cargo,2000,16,1137.78
+V003,Tanker,1200,14,836.27
+V004,Tanker,3000,15,2400.00
+V005,Passenger,800,20,426.67
+V006,Passenger,1500,22,968.00
+V007,Cargo,2500,14,1088.89
+V008,Tanker,1800,12,921.60
+V009,Passenger,500,18,216.00
+V010,Cargo,3500,15,1750.00
